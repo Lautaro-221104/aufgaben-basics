@@ -10,7 +10,7 @@ func DrawSolidSquare(length int) {
 
 	for i := 1; i <= length; i++ {
 
-		for i := 1; i <= length; i++ {
+		for k := 1; k <= length; k++ {
 			fmt.Print("#")
 		}
 		fmt.Println()
